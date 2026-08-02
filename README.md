@@ -7,7 +7,7 @@ forecasting, and neural network classification.
 
 ## Overview
 
-This project explores a dataset of ~1,000 Amazon customer reviews across 
+This project explores a dataset of 1,000 Amazon customer reviews across 
 three techniques:
 
 1. **NLP Preprocessing & Text Analysis** — cleaning review text (tokenization, 
